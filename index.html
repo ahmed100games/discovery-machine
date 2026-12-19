@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>آلة الاكتشاف العشوائي</title>
+<meta name="description" content="اكتشافات حقيقية من الإنترنت، متحقق منها بمصادرها، ومع كل واحد حاجة تعملها بإيدك.">
+<meta name="theme-color" content="#070b14">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="bg-orbs" aria-hidden="true"><span></span><span></span><span></span></div>
+
+<div id="app">
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">✦</span>
+      <span class="brand-text">آلة الاكتشاف العشوائي</span>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HOME -->
+    <section class="view" id="view-home">
+      <div class="hero">
+        <p class="hero-meta" id="topMeta"></p>
+        <p class="kicker">مش حقائق عامة. اكتشافات متحقق منها، بمصادرها، ومعاها حاجة تعملها.</p>
+        <button class="surprise" id="surprise" aria-label="اكتشاف جديد">
+          <span class="surprise-ring" aria-hidden="true"></span>
+          <span class="surprise-label">فاجئني</span>
+          <span class="surprise-sub">اضغط لاكتشاف جديد</span>
+        </button>
+        <p class="hero-note" id="heroNote"></p>
+      </div>
+
+      <div class="chips" id="chips" role="group" aria-label="التصنيفات"></div>
+      <div id="cardArea" aria-live="polite"></div>
+    </section>
+
+    <!-- SAVED -->
+    <section class="view hidden" id="view-saved">
+      <h2 class="view-title">المحفوظات</h2>
+      <p class="view-sub" id="savedSub"></p>
+      <div id="savedList" class="mini-list"></div>
+    </section>
+
+    <!-- HISTORY -->
+    <section class="view hidden" id="view-history">
+      <h2 class="view-title">السجل</h2>
+      <p class="view-sub" id="historySub"></p>
+      <div id="historyList" class="mini-list"></div>
+      <button class="ghost-btn danger" id="resetHistory">صفّر السجل وابدأ من الأول</button>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="view hidden" id="view-about">
+      <h2 class="view-title">عن التطبيق</h2>
+      <div class="prose" id="aboutBody"></div>
+    </section>
+  </main>
+
+  <nav class="tabbar" role="tablist">
+    <button class="tab active" data-view="home" role="tab">الاكتشاف</button>
+    <button class="tab" data-view="saved" role="tab">المحفوظات<span class="badge" id="savedBadge" hidden></span></button>
+    <button class="tab" data-view="history" role="tab">السجل</button>
+    <button class="tab" data-view="about" role="tab">عن التطبيق</button>
+  </nav>
+</div>
+
+<script src="data.js"></script>
+<script src="search-adapter.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
