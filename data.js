@@ -35,7 +35,8 @@ window.DISCOVERIES = [
    "hessdalen",
    "catatumbo"
   ],
-  "tested": true
+  "tested": true,
+  "tested_note": "صفحة NOAA اتقرأت، والتسجيل الصوتي نفسه (bloop.wav، مسرّع ١٦ مرة) اتأكد إنه بيفتح (HTTP 200، ملف صوتي 165 كيلوبايت)."
  },
  {
   "id": "hessdalen",
@@ -111,7 +112,8 @@ window.DISCOVERIES = [
    "hessdalen",
    "tesla-valve"
   ],
-  "tested": true
+  "tested": false,
+  "tested_note": "المصادر (IOP Spark وورقة 1969) اتفتحت واتقرأت. الخطوة العملية تجربة منزلية نتيجتها مش مضمونة، فما اتعملتش هنا."
  },
  {
   "id": "catatumbo",

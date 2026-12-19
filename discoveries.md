@@ -1,6 +1,6 @@
 # قائمة الاكتشافات ومصادرها
 
-إجمالي: 41 اكتشافًا في 10 تصنيفات · مصادر: 82
+إجمالي: 41 اكتشافًا في 10 تصنيفات · مصادر: 82 · متحقق بالكامل: 17
 
 
 ## ظواهر علمية غريبة
@@ -12,6 +12,7 @@
 - Cryogenic (Ice) sounds — NOAA / PMEL Acoustics Program  
   https://www.pmel.noaa.gov/acoustics/sounds_cryogenic.html
 - الاستكشاف: اسمع الصوت واقرأ التفسير الرسمي — https://www.pmel.noaa.gov/acoustics/sounds/bloop.html
+- ملاحظة التحقق: صفحة NOAA اتقرأت، والتسجيل الصوتي نفسه (bloop.wav، مسرّع ١٦ مرة) اتأكد إنه بيفتح (HTTP 200، ملف صوتي 165 كيلوبايت).
 
 ### أضواء هيسدالين — وميض في وادي نرويجي ✅ متحقق بالكامل
 *The Hessdalen Lights* — `hessdalen`
@@ -21,13 +22,14 @@
   https://old.hessdalen.org/reports/scex1802217251.pdf
 - الاستكشاف: اقرأ تقرير المشروع الأصلي ١٩٨٤ — https://old.hessdalen.org/reports/hpreport84.shtml
 
-### ظاهرة مبيمبا — مية سخنة بتتجمد أسرع؟ ✅ متحقق بالكامل
+### ظاهرة مبيمبا — مية سخنة بتتجمد أسرع؟
 *The Mpemba Effect* — `mpemba`
 - The Mpemba effect — IOP Spark (Institute of Physics)  
   https://spark.iop.org/mpemba-effect
 - Cool? (Mpemba & Osborne, 1969) — Physics Education, IOP Publishing — 1969  
   https://iopscience.iop.org/article/10.1088/0031-9120/4/3/312
 - الاستكشاف: اعمل التجربة بنفسك في الفريزر — https://spark.iop.org/mpemba-effect
+- ملاحظة التحقق: المصادر (IOP Spark وورقة 1969) اتفتحت واتقرأت. الخطوة العملية تجربة منزلية نتيجتها مش مضمونة، فما اتعملتش هنا.
 
 ### برق كاتاتومبو — مكان على الأرض بيبرق ٣٠٠ ليلة في السنة ✅ متحقق بالكامل
 *Catatumbo Lightning* — `catatumbo`
