@@ -9,7 +9,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon-192.png" sizes="192x192">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
-<link rel="stylesheet" href="styles.css?v=3">
+<link rel="stylesheet" href="styles.css?v=4">
 </head>
 <body>
 <div class="bg-orbs" aria-hidden="true"><span></span><span></span><span></span></div>
@@ -23,21 +23,27 @@
   </header>
 
   <main id="main">
-    <!-- HOME -->
+    <!-- HOME: deck -->
     <section class="view" id="view-home">
-      <div class="hero">
-        <p class="hero-meta" id="topMeta"></p>
-        <p class="kicker">مش حقائق عامة. اكتشافات متحقق منها، بمصادرها، ومعاها حاجة تعملها.</p>
-        <button class="surprise" id="surprise" aria-label="اكتشاف جديد">
-          <span class="surprise-ring" aria-hidden="true"></span>
-          <span class="surprise-label">فاجئني</span>
-          <span class="surprise-sub">اضغط لاكتشاف جديد</span>
-        </button>
-        <p class="hero-note" id="heroNote"></p>
-      </div>
+      <p class="hero-meta" id="topMeta"></p>
 
       <div class="chips" id="chips" role="group" aria-label="التصنيفات"></div>
-      <div id="cardArea" aria-live="polite"></div>
+
+      <div class="stage" id="stage" aria-live="polite">
+        <div id="cardSlot"></div>
+      </div>
+
+      <div class="deckbar" id="deckbar">
+        <button class="nav-btn" id="prevBtn" type="button" aria-label="السابق">›</button>
+        <div class="deck-mid">
+          <span class="counter" id="counter">٠ من ٤١</span>
+          <div class="progress"><span id="progressFill"></span></div>
+        </div>
+        <button class="nav-btn" id="nextBtn" type="button" aria-label="التالي">‹</button>
+      </div>
+
+      <button class="surprise-sm" id="surprise" type="button">فاجئني ببطاقة جديدة</button>
+      <p class="hint" id="heroNote"></p>
     </section>
 
     <!-- SAVED -->
@@ -52,7 +58,7 @@
       <h2 class="view-title">السجل</h2>
       <p class="view-sub" id="historySub"></p>
       <div id="historyList" class="mini-list"></div>
-      <button class="ghost-btn danger" id="resetHistory">صفّر السجل وابدأ من الأول</button>
+      <button class="ghost-btn danger" id="resetHistory" type="button">صفّر السجل وابدأ من الأول</button>
     </section>
 
     <!-- ABOUT -->
@@ -63,15 +69,15 @@
   </main>
 
   <nav class="tabbar" role="tablist">
-    <button class="tab active" data-view="home" role="tab">الاكتشاف</button>
-    <button class="tab" data-view="saved" role="tab">المحفوظات<span class="badge" id="savedBadge" hidden></span></button>
-    <button class="tab" data-view="history" role="tab">السجل</button>
-    <button class="tab" data-view="about" role="tab">عن التطبيق</button>
+    <button class="tab active" data-view="home" role="tab" type="button">الاكتشاف</button>
+    <button class="tab" data-view="saved" role="tab" type="button">المحفوظات<span class="badge" id="savedBadge" hidden></span></button>
+    <button class="tab" data-view="history" role="tab" type="button">السجل</button>
+    <button class="tab" data-view="about" role="tab" type="button">عن التطبيق</button>
   </nav>
 </div>
 
-<script src="data.js?v=3"></script>
-<script src="search-adapter.js?v=3"></script>
-<script src="app.js?v=3"></script>
+<script src="data.js?v=4"></script>
+<script src="search-adapter.js?v=4"></script>
+<script src="app.js?v=4"></script>
 </body>
 </html>
