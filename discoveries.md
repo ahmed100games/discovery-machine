@@ -1,6 +1,6 @@
 # قائمة الاكتشافات ومصادرها
 
-إجمالي: 41 اكتشافًا في 10 تصنيفات · مصادر: 82 · متحقق بالكامل: 17
+إجمالي: 48 اكتشافًا في 10 تصنيفات · مصادر: 96 · متحقق بالكامل: 31
 
 
 ## ظواهر علمية غريبة
@@ -55,6 +55,15 @@
   https://media.bom.gov.au/social/blog/2272/whats-the-science-behind-these-spectacular-weather-photos/
 - الاستكشاف: اقرأ التعريف العلمي وقارنه بصور حقيقية — https://glossary.ametsoc.org/wiki/morning-glory/
 
+### ستيف — الشفق اللي اكتشفه هواة تصوير مش علماء ✅ متحقق بالكامل
+*STEVE (Strong Thermal Emission Velocity Enhancement)* — `steve-aurora`
+- New science in plain sight: Citizen scientists lead to the discovery of optical structure in the upper atmosphere — Science Advances (PMC full text) — 2018-03-14  
+  https://pmc.ncbi.nlm.nih.gov/articles/PMC5851661/
+- There's a new aurora in subpolar skies. Its name is Steve — Science / AAAS — 2018-03-14  
+  https://www.science.org/content/article/there-s-new-aurora-subpolar-skies-its-name-steve
+- الاستكشاف: شوف الشريط واقرأ ورقة الاكتشاف — https://pmc.ncbi.nlm.nih.gov/articles/PMC5851661/
+- ملاحظة التحقق: الورقة الكاملة اتقرأت من PMC (٦٠٠٠ كلفن، تدفق أيونات غربي، قياسات Swarm)، وخبر Science اتفتح واتطابق معاها.
+
 
 ## اختراعات منسية
 
@@ -89,6 +98,15 @@
 - B.F. Skinner's Nose Cone of a Pigeon-Guided Missile — Smithsonian Institution (object record)  
   https://www.si.edu/object/nmah_690069
 - الاستكشاف: شوف النموذج الأصلي في المتحف — https://www.si.edu/object/nmah_690069
+
+### التليموبيلوسكوب — أول رادار في التاريخ، واترفض ✅ متحقق بالكامل
+*Telemobiloskop (Christian Hülsmeyer)* — `telemobiloskop`
+- Postergalerie: Christian Hülsmeyer — Patentschrift Nr. 165546 — Deutsches Patent- und Markenamt (DPMA) — 2010  
+  https://www.dpma.de/docs/postergalerie/postergalerie2010_08_huelsmeyer.pdf
+- Christian Hülsmeyer and the Telemobiloscope — Radar World (radarworld.org)  
+  https://www.radarworld.org/huelsmeyer.html
+- الاستكشاف: اقرأ نص براءة الاختراع ١٩٠٤ — https://www.radarworld.org/huelsmeyer.html
+- ملاحظة التحقق: بوستر DPMA (فيه نص البراءة 165546 وصورة الجهاز) وصفحة radarworld اتفتحوا واتطابقوا: تقديم ٣٠ أبريل ١٩٠٤، عرض ١٨ مايو ١٩٠٤ على كوبري هوهنتسولرن، مدى ٣٠٠٠ م.
 
 
 ## مواقع غير عادية
@@ -199,32 +217,53 @@
 - الاستكشاف: شغّل استعلام على نسخة تجريبية — https://latest.datasette.io/
 - ملاحظة التحقق: النسخة التجريبية العامة بترد 200 وتشتغل.
 
+### سكين الجيش السويسري للبيانات — في المتصفح ومجاني ✅ متحقق بالكامل
+*CyberChef* — `cyberchef`
+- gchq/CyberChef — The Cyber Swiss Army Knife — GitHub (GCHQ)  
+  https://github.com/gchq/CyberChef
+- CyberChef (web app) — GCHQ  
+  https://gchq.github.io/CyberChef/
+- الاستكشاف: فك تشفير نص دلوقتي — https://gchq.github.io/CyberChef/
+- ملاحظة التحقق: ريبو GitHub (ترخيص Apache 2.0، ٣٦٬٨٣٦ نجمة، وصف العمليات) ونسخة المتصفح على gchq.github.io اتفتحوا واتطابقوا.
+
 
 ## مشاريع مفتوحة المصدر
 
-### Sonic Pi — اعمل موسيقى بالكود
+### Sonic Pi — اعمل موسيقى بالكود ✅ متحقق بالكامل
 *Sonic Pi* — `sonic-pi`
 - Sonic Pi — Live code music in your browser, desktop or DAW — sonic-pi.net  
   https://sonic-pi.net/
 - Sonic Pi — a free music and computing resource for teachers — Raspberry Pi Foundation — 2013-09-24  
   https://www.raspberrypi.org/blog/sonic-pi-free-music-and-computing-resource/
 - الاستكشاف: شغّل أول نغمة — https://sonic-pi.net/
+- ملاحظة التحقق: sonic-pi.net شغال وبيقّدم نسخة ويب (Sonic Pi 6) ونسخ ديسكتوب، وصفحة مؤسسة راسبيري باي عن الأداة اتفتحت.
 
-### OpenVSP — صمّم طيارة في برنامج من ناسا
+### OpenVSP — صمّم طيارة في برنامج من ناسا ✅ متحقق بالكامل
 *OpenVSP* — `openvsp`
 - OpenVSP — openvsp.org (NASA-developed, open source)  
   https://openvsp.org/
 - Vehicle Sketch Pad (VSP) — LAR-17491-1 — NASA Software Catalog  
   https://software.nasa.gov/software/LAR-17491-1
 - الاستكشاف: صمّم شكل بسيط واقرأ أرقامه — https://openvsp.org/
+- ملاحظة التحقق: openvsp.org شغال وآخر إصدار 3.57.0 (نوفمبر ٢٠٢٦)، وسجل برنامج ناسا LAR-17491-1 اتفتح واتطابق.
 
-### Precious Plastic — مصنع إعادة تدوير مفتوح المصدر
+### Precious Plastic — مصنع إعادة تدوير مفتوح المصدر ✅ متحقق بالكامل
 *Precious Plastic* — `precious-plastic`
 - Precious Plastic — Reducing plastic waste, everywhere — preciousplastic.com  
   https://www.preciousplastic.com/
 - Precious Plastic open-source recycling machines — Dezeen — 2013-10-21  
   https://www.dezeen.com/2013/10/21/precious-plastic-open-source-local-recycling-workshop-dave-hakkens/
 - الاستكشاف: شوف الماكينات والورش القريبة منك — https://www.preciousplastic.com/machines/overview
+- ملاحظة التحقق: صفحة الماكينات (Machines overview) وخريطة الورش (map.preciousplastic.com) اتفتحوا، ومقال Dezeen عن المشروع اتفتح واتطابق.
+
+### شبكة رسائل من غير إنترنت ولا شبكة موبايل ✅ متحقق بالكامل
+*Meshtastic* — `meshtastic`
+- Introduction — Meshtastic documentation — Meshtastic  
+  https://meshtastic.org/docs/introduction/
+- meshtastic/firmware — GitHub (Meshtastic)  
+  https://github.com/meshtastic/firmware
+- الاستكشاف: شوف الأجهزة اللي تقدر تجيبها — https://meshtastic.org/docs/introduction/
+- ملاحظة التحقق: صفحة الـIntroduction (LoRa، مسافة كيلومترات، تشفير، شبكة لامركزية، بدون راوتر) وريبو الفيرموير على GitHub اتفتحوا واتطابقوا.
 
 
 ## قواعد بيانات وموارد عامة
@@ -265,16 +304,26 @@
 - الاستكشاف: دوّر على كلمة في صحيفة قديمة — https://loc.gov/collections/chronicling-america
 - ملاحظة التحقق: صفحة المجموعة بترد 200 وبترجع عناصر صحف حقيقية بتواريخها.
 
+### ٥.٢ مليون صورة من سميثسونيان — مجانًا وبترخيص مفتوح ✅ متحقق بالكامل
+*Smithsonian Open Access* — `smithsonian-open`
+- Smithsonian Open Access — Smithsonian Institution  
+  https://www.si.edu/openaccess
+- Smithsonian Releases 2.8 Million Free Images for Broader Public Use — Smithsonian Institution (newsdesk) — 2020-02-25  
+  https://www.si.edu/newsdesk/releases/smithsonian-releases-28-million-free-images-broader-public-use
+- الاستكشاف: ابحث عن صورة واستخدمها — https://www.si.edu/openaccess
+- ملاحظة التحقق: صفحة Open Access (٥.٢ مليون عنصر + API + GitHub) وبيان الإطلاق ٢٠٢٠ (٢.٨ مليون صورة) اتفتحوا واتطابقوا.
+
 
 ## مفاهيم هندسية غير متوقعة
 
-### صمام تسلا — صمّام اتجاه واحد من غير أي جزء متحرك
+### صمام تسلا — صمّام اتجاه واحد من غير أي جزء متحرك ✅ متحقق بالكامل
 *The Tesla Valve* — `tesla-valve`
 - US1329559A — Valvular conduit (Nikola Tesla) — Google Patents — 1920  
   https://patents.google.com/patent/US1329559A/en
 - The Tesla Valve: One Way Flow With No Moving Parts — Make: — 2012-01-05  
   https://makezine.com/article/digital-fabrication/3d-printing-workshop/the-tesla-valve-one-way-flow-with-no-moving-parts/
 - الاستكشاف: شوف الفرق بين الاتجاهين — https://patents.google.com/patent/US1329559A/en
+- ملاحظة التحقق: براءة الاختراع US1329559 على Google Patents اتفتحت (الرسم والوصف)، ومقال Make: بعنوان «One Way Flow With No Moving Parts» اتفتح واتطابق مع الفكرة.
 
 ### البادجير — مكيّف هواء فارسي من غير كهرباء
 *Bādgīr (Windcatcher)* — `badgir`
@@ -300,16 +349,26 @@
   https://www.motioneering.ca/our-work/taipei-101
 - الاستكشاف: شوف الكرة من مكانها في البرج — https://www.taipei-101.com.tw/en/observatory/feature/damper
 
+### نهر تحت الأرض — كاتدرائية طوكيو اللي بتمنع الغرق ✅ متحقق بالكامل
+*Metropolitan Area Outer Underground Discharge Channel (G-Cans)* — `g-cans`
+- About the Metropolitan Outer Area Underground Discharge Channel — Ministry of Land, Infrastructure, Transport and Tourism (MLIT), Japan  
+  https://www.ktr.mlit.go.jp/edogawa/edogawa00576.html
+- The Metropolitan Area Outer Underground Discharge Channel — Japan Travel (JNTO)  
+  https://www.japan.travel/en/spot/1524/
+- الاستكشاف: خد جولة في النفق من غير ما تسافر — https://www.japan.travel/en/spot/1524/
+- ملاحظة التحقق: صفحة MLIT الإنجليزية (وصف المنشأة + جدول الإنشاءات والآثار) وصفحة Japan Travel (الصور، والجولات وحجزها قبل ٤ أسابيع) اتفتحوا واتطابقوا.
+
 
 ## إنجازات بشرية غير عادية
 
-### نيللي بلي — ٧٢ يومًا حول العالم
+### نيللي بلي — ٧٢ يومًا حول العالم ✅ متحقق بالكامل
 *Nellie Bly* — `nellie-bly`
 - Nellie Bly: A Resource Guide — Library of Congress — 2024-12-04  
   https://guides.loc.gov/nellie-bly
 - Nellie Bly: Topics in Chronicling America — Library of Congress — 2025-06-12  
   https://guides.loc.gov/chronicling-america-nellie-bly
 - الاستكشاف: اقرأ الصحف الأصلية للرحلة — https://guides.loc.gov/nellie-bly
+- ملاحظة التحقق: دليل مكتبة الكونجرس عن نيللي بلي ودليل Chronicling America الخاص بيها اتفتحوا، وصفحة الموضوع فيها روابط لصفحات صحف من ١٨٩٠.
 
 ### رهبان جبل هيي — ١٠٠٠ يوم مشي في ٧ سنين
 *Kaihōgyō* — `kaihogyo`
@@ -319,13 +378,14 @@
   https://doi.org/10.18874/jjrs.14.2-3.1987.185-202
 - الاستكشاف: شوف المسار والأرقام من مصدر ياباني/أكاديمي — https://www.npr.org/2010/05/11/125223168/monks-enlightenment-begins-with-a-marathon-walk
 
-### أطول مقطوعة موسيقية — ٦٣٩ سنة
+### أطول مقطوعة موسيقية — ٦٣٩ سنة ✅ متحقق بالكامل
 *ORGAN²/ASLSP (John Cage)* — `cage-aslsp`
 - John-Cage-Orgel-Kunst-Projekt — aslsp.org (official project)  
   https://www.aslsp.org/
 - John Cage Organ Project — City of Halberstadt (official)  
   https://www.halberstadt.de/en/john-cage-organ-project/john-cage-organ-project.html
 - الاستكشاف: شوف حالة الأداء دلوقتي — https://www.aslsp.org/
+- ملاحظة التحقق: موقع المشروع aslsp.org اتفتح وفيه تغيير النغمة ٢٠٢٦ (٢٥ سنة على بداية المشروع)، وصفحة مدينة هالبرشتات اتفتحت.
 
 ### الرجل اللي مشي حول العالم ١١ سنة
 *Jean Béliveau* — `jean-beliveau`
@@ -338,13 +398,14 @@
 
 ## أفكار مشاريع غير تقليدية
 
-### Distributed Proofreaders — صحّح كتابًا لدخول مكتبة البشرية
+### Distributed Proofreaders — صحّح كتابًا لدخول مكتبة البشرية ✅ متحقق بالكامل
 *Distributed Proofreaders* — `distributed-proofreaders`
 - Distributed Proofreaders — Welcome — pgdp.net  
   https://www.pgdp.net/c/
 - Volunteers' FAQ — Project Gutenberg  
   https://www.gutenberg.org/help/volunteers_faq.html
 - الاستكشاف: صحّح صفحتك الأولى — https://www.pgdp.net/c/
+- ملاحظة التحقق: الموقع pgdp.net وصفحة الجولات /c/ اتفتحوا والتسجيل متاح، والصفحة فيها إعلان مؤقت عن تقليل حد الصفحات في P1 وP2.
 
 ### ريبير كافيه — قهوة وإصلاح في نفس المكان
 *Repair Café* — `repair-cafe`
@@ -369,3 +430,13 @@
 - About Us — e-NABLE — Enabling The Future — 2014-01-15  
   https://enablingthefuture.org/about/
 - الاستكشاف: شوف التصميمات وإزاي بتتبني — https://enablingthefuture.org/learn-more-get-involved/
+
+### لعبة فيديو حلّت لغز بروتين عمره ١٥ سنة ✅ متحقق بالكامل
+*Foldit* — `foldit`
+- Crystal structure of a monomeric retroviral protease solved by protein folding game players — Nature Structural & Molecular Biology (PMC full text) — 2011-09-18  
+  https://pmc.ncbi.nlm.nih.gov/articles/PMC3705907/
+- Predicting protein structures with a multiplayer online game — Nature (PMC full text) — 2010-08-05  
+  https://pmc.ncbi.nlm.nih.gov/articles/PMC2956414/
+- الاستكشاف: العب أول لغز بنفسك — https://fold.it/
+- ملاحظة التحقق: الورقتين اتفتحوا من PMC واتطابقوا (M-PMV، ١٥ سنة، ونماذج جودة كافية للتحديد)، وموقع fold.it شغال وفيه لغز حالي ومكتوب عليه ١٨ سنة على إطلاقه.
+

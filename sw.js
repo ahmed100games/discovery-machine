@@ -1,5 +1,5 @@
 /* Service worker — التطبيق يفتح من غير إنترنت، والتحديثات بتوصل */
-var CACHE = 'rdm-v3';
+var CACHE = 'rdm-v4';
 var ASSETS = ['./', './index.html', './styles.css', './app.js', './data.js', './search-adapter.js', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png'];
 
 self.addEventListener('install', function (e) {

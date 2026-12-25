@@ -877,7 +877,8 @@ window.DISCOVERIES = [
    "openvsp",
    "datasette"
   ],
-  "tested": false
+  "tested": true,
+  "tested_note": "sonic-pi.net شغال وبيقّدم نسخة ويب (Sonic Pi 6) ونسخ ديسكتوب، وصفحة مؤسسة راسبيري باي عن الأداة اتفتحت."
  },
  {
   "id": "openvsp",
@@ -915,7 +916,8 @@ window.DISCOVERIES = [
    "sonic-pi",
    "tesla-valve"
   ],
-  "tested": false
+  "tested": true,
+  "tested_note": "openvsp.org شغال وآخر إصدار 3.57.0 (نوفمبر ٢٠٢٦)، وسجل برنامج ناسا LAR-17491-1 اتفتح واتطابق."
  },
  {
   "id": "precious-plastic",
@@ -953,7 +955,8 @@ window.DISCOVERIES = [
    "enable",
    "repair-cafe"
   ],
-  "tested": false
+  "tested": true,
+  "tested_note": "صفحة الماكينات (Machines overview) وخريطة الورش (map.preciousplastic.com) اتفتحوا، ومقال Dezeen عن المشروع اتفتح واتطابق."
  },
  {
   "id": "usgs-earthquakes",
@@ -1147,7 +1150,8 @@ window.DISCOVERIES = [
    "badgir",
    "yakhchal"
   ],
-  "tested": false
+  "tested": true,
+  "tested_note": "براءة الاختراع US1329559 على Google Patents اتفتحت (الرسم والوصف)، ومقال Make: بعنوان «One Way Flow With No Moving Parts» اتفتح واتطابق مع الفكرة."
  },
  {
   "id": "badgir",
@@ -1299,7 +1303,8 @@ window.DISCOVERIES = [
    "chronicling-america",
    "kaihogyo"
   ],
-  "tested": false
+  "tested": true,
+  "tested_note": "دليل مكتبة الكونجرس عن نيللي بلي ودليل Chronicling America الخاص بيها اتفتحوا، وصفحة الموضوع فيها روابط لصفحات صحف من ١٨٩٠."
  },
  {
   "id": "kaihogyo",
@@ -1375,7 +1380,8 @@ window.DISCOVERIES = [
    "kaihogyo",
    "pitch-drop"
   ],
-  "tested": false
+  "tested": true,
+  "tested_note": "موقع المشروع aslsp.org اتفتح وفيه تغيير النغمة ٢٠٢٦ (٢٥ سنة على بداية المشروع)، وصفحة مدينة هالبرشتات اتفتحت."
  },
  {
   "id": "jean-beliveau",
@@ -1451,7 +1457,8 @@ window.DISCOVERIES = [
    "repair-cafe",
    "enable"
   ],
-  "tested": false
+  "tested": true,
+  "tested_note": "الموقع pgdp.net وصفحة الجولات /c/ اتفتحوا والتسجيل متاح، والصفحة فيها إعلان مؤقت عن تقليل حد الصفحات في P1 وP2."
  },
  {
   "id": "repair-cafe",
@@ -1566,5 +1573,278 @@ window.DISCOVERIES = [
    "repair-cafe"
   ],
   "tested": false
+ },
+ {
+  "id": "steve-aurora",
+  "cat": "science",
+  "name": "ستيف — الشفق اللي اكتشفه هواة تصوير مش علماء",
+  "name_en": "STEVE (Strong Thermal Emission Velocity Enhancement)",
+  "hook": "شريط بنفسجي رفيع في السما صوره هواة في كندا ٢٠١٥ وسموه «ستيف» على اسم حية من فيلم كرتون. بعد سنتين قمر صناعي أوروبي عدّى فوقه في نفس اللحظة، ولقى إنه ظاهرة علماء الشفق ما كانوش وصفوها قبل كده.",
+  "what": "ستيف شريط ضوء بنفسجي-أبيض بيمتد شرق-غرب في عرض جغرافي أقل من الشفق القطبي العادي (subauroral)، يعني بعيد عن الدايرة اللي العلماء بيصوروا فيها عادةً. المشاهدات الأولى المنظمة كانت من مصورين في ألبرتا، كندا، حوالي ٢٠١٥، وجمعوا صورهم وأسماؤهم على جروباتهم، والاسم «ستيف» طلع من عندهم.",
+  "how": "الورقة اللي نشرتها Science Advances في مارس ٢٠١٨ قالت إن القمر الصناعي Swarm التابع لوكالة الفضاء الأوروبية عدّى فوق الشريط في نفس وقت تصويره من الأرض. القياسات: حرارة إلكترونات أعلى من ٦٠٠٠ كلفن، انخفاض في كثافة الإلكترونات، وتدفق أيونات غربي قوي — وده وصف ظاهرة معروفة اسمها SAID (Subauroral Ion Drift). يعني اللي الناس شايفينه هو الوجه البصري لـSAID، والعلماء حافظوا على اسم الهواة وحوّلوه لاختصار: Strong Thermal Emission Velocity Enhancement.",
+  "why": "لأنه بيظهر بعيد عن المناطق اللي بيشتغل فيها علماء الشفق، وبيبان بوضوح في كاميرات عادية، فالناس اللي شافته ما كانوش باحثين. والاكتشاف نفسه اتحقق لما القمر الصناعي عدّى صدفة في نفس اللحظة — حاجة مش بتتكرر كتير.",
+  "explore": {
+   "label": "شوف الشريط واقرأ ورقة الاكتشاف",
+   "steps": [
+    "افتح الورقة على PMC واقرأ الـAbstract: هتلاقي وصف الشريط البنفسجي وربطه بـSAID",
+    "بص على شكل ١ في الورقة (صورة الشريط من ٢٥ يوليو ٢٠١٦) وقارنه بصور الشفق العادي",
+    "دوّر على «STEVE aurora» على يوتيوب — هتشوف فيديوهات هواة من كندا ونيوزيلندا للشريط وهو بيتحرك"
+   ],
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5851661/"
+  },
+  "sources": [
+   {
+    "t": "New science in plain sight: Citizen scientists lead to the discovery of optical structure in the upper atmosphere",
+    "p": "Science Advances (PMC full text)",
+    "d": "2018-03-14",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5851661/"
+   },
+   {
+    "t": "There's a new aurora in subpolar skies. Its name is Steve",
+    "p": "Science / AAAS",
+    "d": "2018-03-14",
+    "u": "https://www.science.org/content/article/there-s-new-aurora-subpolar-skies-its-name-steve"
+   }
+  ],
+  "related": [
+   "hessdalen",
+   "catatumbo"
+  ],
+  "tested": true,
+  "tested_note": "الورقة الكاملة اتقرأت من PMC (٦٠٠٠ كلفن، تدفق أيونات غربي، قياسات Swarm)، وخبر Science اتفتح واتطابق معاها."
+ },
+ {
+  "id": "telemobiloskop",
+  "cat": "inventions",
+  "name": "التليموبيلوسكوب — أول رادار في التاريخ، واترفض",
+  "name_en": "Telemobiloskop (Christian Hülsmeyer)",
+  "hook": "سنة ١٩٠٤ راجل ألماني بنى جهاز بيكشف سفينة على بعد ٣ كم ويضرب جرس — وسجّل براءته قبل الحرب العالمية الأولى بـ١٠ سنين. البحرية الألمانية شافته وقرارها كان: مش محتاجينه.",
+  "what": "كريستيان هولسمير قدّم في ٣٠ أبريل ١٩٠٤ براءة اختراع ألمانية رقم 165546 لجهاز سماه «تيليموبيلوسكوب»: بيبعت موجات راديوية، والموجات اللي بترتد من جسم معدني بترجع له، فيعرف إن فيه حاجة هناك ويحدد اتجاهها وينبّه بجرس.",
+  "how": "الجهاز كان بيستخدم مُرسل شرارة (spark-gap) وهوايات، والاتجاه بيتحدد بتدوير الهوائي بالتوازي مع مستقبل. العرض العلني الأول كان في ١٨ مايو ١٩٠٤ على كوبري هوهنتسولرن في كولونيا: لما كانت سفينة تقرب، الجرس كان بيرن. المدى المسجل حوالي ٣٠٠٠ متر، وفي نسخة أمريكية من البراءة (810,150، ١٩٠٦) شرح بالإنجليزي لطريقة عمله.",
+  "why": "لأنه كان سابق وقته: شركات الشحن والبحرية ما شافوش فيه فايدة تجارية، والتقنية وقتها ما كانتش بتقيس المسافة بدقة. الفكرة رجعت بعدها بثلاثين سنة باسم Radar، والاسم الأصلي اتنسى تمامًا.",
+  "explore": {
+   "label": "اقرأ نص براءة الاختراع ١٩٠٤",
+   "steps": [
+    "افتح بوستر مكتب البراءات الألماني (DPMA) عن هولسمير وشوف صورة نص البراءة 165546",
+    "افتح صفحة radarworld.org واقرأ تفاصيل عرض كوبري كولونيا والمدى",
+    "قارن بالبراءة الأمريكية 810,150 اللي فيها شرح إنجليزي كامل لنفس الجهاز"
+   ],
+   "url": "https://www.radarworld.org/huelsmeyer.html"
+  },
+  "sources": [
+   {
+    "t": "Postergalerie: Christian Hülsmeyer — Patentschrift Nr. 165546",
+    "p": "Deutsches Patent- und Markenamt (DPMA)",
+    "d": "2010",
+    "u": "https://www.dpma.de/docs/postergalerie/postergalerie2010_08_huelsmeyer.pdf"
+   },
+   {
+    "t": "Christian Hülsmeyer and the Telemobiloscope",
+    "p": "Radar World (radarworld.org)",
+    "d": "",
+    "u": "https://www.radarworld.org/huelsmeyer.html"
+   }
+  ],
+  "related": [
+   "sigsaly",
+   "pigeon-missile"
+  ],
+  "tested": true,
+  "tested_note": "بوستر DPMA (فيه نص البراءة 165546 وصورة الجهاز) وصفحة radarworld اتفتحوا واتطابقوا: تقديم ٣٠ أبريل ١٩٠٤، عرض ١٨ مايو ١٩٠٤ على كوبري هوهنتسولرن، مدى ٣٠٠٠ م."
+ },
+ {
+  "id": "g-cans",
+  "cat": "eng",
+  "name": "نهر تحت الأرض — كاتدرائية طوكيو اللي بتمنع الغرق",
+  "name_en": "Metropolitan Area Outer Underground Discharge Channel (G-Cans)",
+  "hook": "تحت ضواحي طوكيو فيه نفق بطول ٦.٣ كم على عمق ٥٠ متر، وفي آخره قاعة خرسانة ضخمة فيها ٥٩ عمود. الغرض مش سياحي: تشرب فيضان الأنهار الصغيرة وترميه في نهر إيدو.",
+  "what": "قناة تصريف تحت الأرض بتخدم أحواض أنهار ناكاغاوا وأيازي في سايتاما وطوكيو. المية بتدخل من أبار رأسية، تمشي في النفق الرئيسي، تهدى في حوض ضغط كبير، وبعدين طلمبات ترميها في نهر إيدو — فالمناطق المنخفضة ما بتغرقش وقت الأمطار الغزيرة.",
+  "how": "الإنشاءات من مارس ١٩٩٣ لحد يونيو ٢٠٠٦، ١٣ سنة. أول جزء (٣.٣ كم من الباراميل رقم ٣ لمحطة الطلمبات) اشتغل مؤقتًا من يونيو ٢٠٠٢ عشان يستفيدوا بيه بدري. وزارة النقل اليابانية بتنشر مقارنة بين أضرار الغرق قبل وبعد التشغيل.",
+  "why": "لأنه كله تحت الأرض فمحدش بيشوفه في حياته اليومية، وأخبار البنية التحتية مش بتبان غير وقت الكارثة. اللي خلّاه معروف برة اليابان إنه بقى مكان تصوير ومزار بجولات مدفوعة، وبيتسمى «المعبد».",
+  "explore": {
+   "label": "خد جولة في النفق من غير ما تسافر",
+   "steps": [
+    "افتح صفحة وزارة النقل اليابانية (MLIT) واقرأ وصف المنشأة وجدول الإنشاءات",
+    "افتح صفحة Japan Travel وشوف صور القاعة والعواميد",
+    "لو ناوي تزور: الجولات مدفوعة وبتتحجز قبلها بحوالي ٤ أسابيع"
+   ],
+   "url": "https://www.japan.travel/en/spot/1524/"
+  },
+  "sources": [
+   {
+    "t": "About the Metropolitan Outer Area Underground Discharge Channel",
+    "p": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT), Japan",
+    "d": "",
+    "u": "https://www.ktr.mlit.go.jp/edogawa/edogawa00576.html"
+   },
+   {
+    "t": "The Metropolitan Area Outer Underground Discharge Channel",
+    "p": "Japan Travel (JNTO)",
+    "d": "",
+    "u": "https://www.japan.travel/en/spot/1524/"
+   }
+  ],
+  "related": [
+   "yakhchal",
+   "badgir"
+  ],
+  "tested": true,
+  "tested_note": "صفحة MLIT الإنجليزية (وصف المنشأة + جدول الإنشاءات والآثار) وصفحة Japan Travel (الصور، والجولات وحجزها قبل ٤ أسابيع) اتفتحوا واتطابقوا."
+ },
+ {
+  "id": "smithsonian-open",
+  "cat": "data",
+  "name": "٥.٢ مليون صورة من سميثسونيان — مجانًا وبترخيص مفتوح",
+  "name_en": "Smithsonian Open Access",
+  "hook": "أكبر مجمع متاحف في أمريكا نزّل ملايين الصور والموديلات ثلاثية الأبعاد من مجموعاته على الإنترنت بترخيص CC0: تستخدمها في أي حاجة، حتى تجاريًا، من غير ما تسأل حد.",
+  "what": "Smithsonian Open Access منصة بتضم أكتر من ٥.٢ مليون عنصر رقمي ثنائي وثلاثي الأبعاد من متاحف وأرشيفات سميثسونيان: صور فوتوغرافية، مخطوطات، عينات علمية، وموديلات 3D زي موديل الماموث ومركبة أبولو ١١.",
+  "how": "المنصة اتطلقت فبراير ٢٠٢٠ بـ٢.٨ مليون صورة، والعدد كبر بعدها لـ٥.٢ مليون. فيه API رسمي (api.si.edu) ومستودع GitHub فيه البيانات والأدوات، والبحث متاح من الموقع نفسه. الترخيص CC0 يعني ملك عام: تنزيل واستخدام وتعديل من غير إذن.",
+  "why": "لأن معظم الناس فاكرين إن صور المتاحف محمية بحقوق ملكية، فمش بيتوقعوا إن فيه مخزون بالحجم ده متاح للاستخدام الحر. وكمان المتحف نفسه مش مشهور كمانصة بيانات زي ما هو مشهور كمتاحف.",
+  "explore": {
+   "label": "ابحث عن صورة واستخدمها",
+   "steps": [
+    "افتح si.edu/openaccess واكتب في البحث حاجة تهمك (مثلاً Egypt أو Apollo)",
+    "افتح أي عنصر واقرأ سطر الترخيص: CC0",
+    "نزّل الصورة بالدقة الكاملة وجرّب تستخدمها في تصميم أو بوست — مش محتاج إذن"
+   ],
+   "url": "https://www.si.edu/openaccess"
+  },
+  "sources": [
+   {
+    "t": "Smithsonian Open Access",
+    "p": "Smithsonian Institution",
+    "d": "",
+    "u": "https://www.si.edu/openaccess"
+   },
+   {
+    "t": "Smithsonian Releases 2.8 Million Free Images for Broader Public Use",
+    "p": "Smithsonian Institution (newsdesk)",
+    "d": "2020-02-25",
+    "u": "https://www.si.edu/newsdesk/releases/smithsonian-releases-28-million-free-images-broader-public-use"
+   }
+  ],
+  "related": [
+   "chronicling-america",
+   "gbif"
+  ],
+  "tested": true,
+  "tested_note": "صفحة Open Access (٥.٢ مليون عنصر + API + GitHub) وبيان الإطلاق ٢٠٢٠ (٢.٨ مليون صورة) اتفتحوا واتطابقوا."
+ },
+ {
+  "id": "foldit",
+  "cat": "projects",
+  "name": "لعبة فيديو حلّت لغز بروتين عمره ١٥ سنة",
+  "name_en": "Foldit",
+  "hook": "لعبة أونلاين بيلعبها ناس عاديين، مش علماء. في ٢٠١١ اللاعبين حلّوا تركيب بروتين فيروس كان العلماء فاشلين فيه من ١٥ سنة — والعلماء بنوا على حلهم بحث في مضادات الفيروسات.",
+  "what": "Foldit لعبة من جامعة واشنطن (٢٠٠٨): اللاعبين بيطوّوا بروتينات ويتنافسوا على أفضل شكل، والدرجات بتتحسب من قواعد الكيمياء نفسها. الفكرة إن البشر أحسن من الخوارزميات في التخمين المكاني ثلاثي الأبعاد.",
+  "how": "الورقة الأولى (Nature، ٢٠١٠) وصفت اللعبة وقدرة اللاعبين على إنتاج نماذج قريبة من الحلول الحقيقية. بعدها (Nature Structural & Molecular Biology، ٢٠١١) اتحدّى الباحثين اللاعبين يحلّوا بروتين M-PMV (فيروس سعادين مرتبط بالإيدز) بعد ما فشلت محاولات حلّه بالطرق التقليدية؛ اللاعبين طلعوا نماذج جودة كافية لتحديد التركيب، والورقة نفسها بتقول إن اللعبة قادرة على حاجة البرامج ما قدرتش عليها.",
+  "why": "لأنه مش بحث في مختبر ولا فريق متخصص. الحل جه من ناس بيقضوا وقتهم في لعبة، وفكرة «المواطن العالم» لسه بتتقابل بشك.",
+  "explore": {
+   "label": "العب أول لغز بنفسك",
+   "steps": [
+    "افتح fold.it وسجّل حساب مجاني",
+    "افتح الـTutorial واتعلم حركة الـwiggle",
+    "اختار لغز للمبتدئين وحاول تحسّن درجته — الدرجة هي مقياس جودة الشكل"
+   ],
+   "url": "https://fold.it/"
+  },
+  "sources": [
+   {
+    "t": "Crystal structure of a monomeric retroviral protease solved by protein folding game players",
+    "p": "Nature Structural & Molecular Biology (PMC full text)",
+    "d": "2011-09-18",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3705907/"
+   },
+   {
+    "t": "Predicting protein structures with a multiplayer online game",
+    "p": "Nature (PMC full text)",
+    "d": "2010-08-05",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2956414/"
+   }
+  ],
+  "related": [
+   "distributed-proofreaders",
+   "sensor-community"
+  ],
+  "tested": true,
+  "tested_note": "الورقتين اتفتحوا من PMC واتطابقوا (M-PMV، ١٥ سنة، ونماذج جودة كافية للتحديد)، وموقع fold.it شغال وفيه لغز حالي ومكتوب عليه ١٨ سنة على إطلاقه."
+ },
+ {
+  "id": "cyberchef",
+  "cat": "tools",
+  "name": "سكين الجيش السويسري للبيانات — في المتصفح ومجاني",
+  "name_en": "CyberChef",
+  "hook": "أداة من المخابرات البريطانية (GCHQ) بتفك تشفير وتحوّل وتضغط وتحلل بيانات — من غير تثبيت، جوه المتصفح، وبمصدر مفتوح تقدر تشوفه.",
+  "what": "CyberChef تطبيق ويب بيعمل عمليات «سيبرانية» كتير في مكان واحد: Base64 وXOR، تشفير AES وDES، ضغط، تحليل بيانات، تحويل صيغ، واستخراج. بتسحب العمليات على «لوحة وصفة» وتشوف النتيجة فورًا.",
+  "how": "مكتوب بجافاسكريبت وباشتغل بالكامل في المتصفح، يعني البيانات اللي بتحطها مش بتطلع من جهازك. الترخيص Apache 2.0، والمصدر على GitHub (أكتر من ٣٦ ألف نجمة)، وفيه نسخة تشتغل offline ومن غير إنترنت.",
+  "why": "لأن أغلب الناس بتفتح مواقع تحويل أونلاين وتبعت بياناتها لسيرفر مجهول. CyberChef بيعمل نفس الشغل من غير ما يبعت حاجة، ولسه محدش بيعرفه برة مجتمع الأمن السيبراني.",
+  "explore": {
+   "label": "فك تشفير نص دلوقتي",
+   "steps": [
+    "افتح gchq.github.io/CyberChef",
+    "اسحب عملية From Base64 على اللوحة، وحط نص متشفر في Input",
+    "شوف النتيجة في Output، وبعدها ضيف To Hex وشوف السلسلة بتشتغل ورا بعضها"
+   ],
+   "url": "https://gchq.github.io/CyberChef/"
+  },
+  "sources": [
+   {
+    "t": "gchq/CyberChef — The Cyber Swiss Army Knife",
+    "p": "GitHub (GCHQ)",
+    "d": "",
+    "u": "https://github.com/gchq/CyberChef"
+   },
+   {
+    "t": "CyberChef (web app)",
+    "p": "GCHQ",
+    "d": "",
+    "u": "https://gchq.github.io/CyberChef/"
+   }
+  ],
+  "related": [
+   "datasette",
+   "rawgraphs"
+  ],
+  "tested": true,
+  "tested_note": "ريبو GitHub (ترخيص Apache 2.0، ٣٦٬٨٣٦ نجمة، وصف العمليات) ونسخة المتصفح على gchq.github.io اتفتحوا واتطابقوا."
+ },
+ {
+  "id": "meshtastic",
+  "cat": "oss",
+  "name": "شبكة رسائل من غير إنترنت ولا شبكة موبايل",
+  "name_en": "Meshtastic",
+  "hook": "أجهزة صغيرة رخيصة بترسل رسائل بينها على مسافة كيلومترات من غير إنترنت ولا شبكة موبايل ولا واي فاي — بشريحة LoRa وبطارية بتقعد أيام.",
+  "what": "Meshtastic مشروع مفتوح المصدر بيحوّل أجهزة LoRa الرخيصة (شرائح ESP32 وnRF52) لشبكة mesh: كل جهاز بيعيد ترحيل رسائل غيره، فالتغطية بتكبر مع عدد الأجهزة اللي في المكان.",
+  "how": "بتظبط الجهاز من الموبايل بالبلوتوث أو من سطر أوامر، وتبعت رسائل نصية وموقع GPS. الاتصال مشفّر، والشبكة لامركزية — مفيش راوتر مركزي، وأي جهاز بيشتغل من غير تليفون أصلًا. المدى بيوصل كيلومترات لكل قفزة حسب التضاريس.",
+  "why": "لأنه بيحل مشكلة الاتصال في الأماكن اللي مفيش فيها تغطية (جبال، رحلات، كوارث)، وبسعر أرخص من أي حل بديل، ومبني على شريحة LoRa المتاحة للجميع.",
+  "explore": {
+   "label": "شوف الأجهزة اللي تقدر تجيبها",
+   "steps": [
+    "افتح meshtastic.org/docs/introduction واقرأ الـIntroduction",
+    "افتح صفحة الـHardware وشوف أجهزة ESP32 وnRF52 وأسعارها",
+    "نزّل تطبيق Meshtastic على تليفونك وشوف لو فيه أجهزة قريبة منك على الخريطة"
+   ],
+   "url": "https://meshtastic.org/docs/introduction/"
+  },
+  "sources": [
+   {
+    "t": "Introduction — Meshtastic documentation",
+    "p": "Meshtastic",
+    "d": "",
+    "u": "https://meshtastic.org/docs/introduction/"
+   },
+   {
+    "t": "meshtastic/firmware",
+    "p": "GitHub (Meshtastic)",
+    "d": "",
+    "u": "https://github.com/meshtastic/firmware"
+   }
+  ],
+  "related": [
+   "sensor-community",
+   "enable"
+  ],
+  "tested": true,
+  "tested_note": "صفحة الـIntroduction (LoRa، مسافة كيلومترات، تشفير، شبكة لامركزية، بدون راوتر) وريبو الفيرموير على GitHub اتفتحوا واتطابقوا."
  }
 ];

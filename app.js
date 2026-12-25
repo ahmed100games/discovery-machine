@@ -17,7 +17,7 @@
     { id: 'projects', label: 'أفكار مشاريع' }
   ];
   var CAT_LABEL = {}; CATS.forEach(function (c) { CAT_LABEL[c.id] = c.label; });
-  var CHECKED_AT = '٢٠ ديسمبر ٢٠٢٦';
+  var CHECKED_AT = '٢٥ ديسمبر ٢٠٢٦';
   var ACCENT = {
     science: '#4fb3ff', inventions: '#f5b942', websites: '#45d0c0', history: '#c78bff',
     tools: '#6ee7a8', oss: '#ff9a6c', data: '#8fb6ff', eng: '#ffd166', human: '#ff8fb1', projects: '#7fd1c1'
